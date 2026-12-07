@@ -2,15 +2,15 @@
 
 to create a cloud use the good-old `mkdir`:
 
-![mkdir](./mkdir.png)
+![mkdir](./imgs/mkdir.png)
 
 to enter it use `cd <dist>`:
 
-![cd](./cd.png)
+![cd](./imgs/cd.png)
 
 and to create a newfile use `touch <file-name>.<extension>`:
 
-![touch](./touch.png)
+![touch](./imgs/touch.png)
 
 we can open that file in any text editor (ONLY VIM), and we would writ the following:
 
@@ -22,8 +22,8 @@ echo "Welcome to IEEE Cloud Circle!, $(date)"
 
 now we make the file executable using `chmod +x`:
 
-![chmod](./chmod.png)
+![chmod](./imgs/chmod.png)
 
 and run it:
 
-![output](./output.png)
+![output](./imgs/output.png)
